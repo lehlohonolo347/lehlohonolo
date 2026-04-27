@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h2>Your Apple Energy Data</h2>
+<a href="/add">Add Data</a> | <a href="/logout">Logout</a>
+
+<table border="1">
+<tr>
+<th>Product</th><th>Year</th><th>Y1 kWh</th><th>Y1 CO2</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{row[2]}}</td>
+<td>{{row[3]}}</td>
+<td>{{row[4]}}</td>
+<td>{{row[9]}}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
